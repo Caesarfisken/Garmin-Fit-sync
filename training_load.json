@@ -1,7 +1,7 @@
 {
   "meta": {
     "athlete_id": "Athlete_3B974C",
-    "generated_at": "2026-11-30T18:34:51.774430",
+    "generated_at": "2026-12-01T09:17:15.560849",
     "window_days": 30,
     "note": "This file covers ALL activity types for training load context. Detailed running lap dynamics remain in latest_run.json (running only). ATL/CTL not calculated here \u2014 Garmin's native training_status and training_load_acute fields are the closest available proxies. HRV and training status may be null on dates where Garmin has no data."
   },
@@ -12,10 +12,21 @@
   },
   "daily_health_metrics_7d": [
     {
+      "date": "2026-12-01",
+      "rhr_bpm": 37,
+      "calories_total": 642.0,
+      "steps": 635,
+      "hrv_avg_ms": 89,
+      "hrv_status": "BALANCED",
+      "training_status": null,
+      "training_load_acute": null,
+      "vo2max": null
+    },
+    {
       "date": "2026-11-30",
       "rhr_bpm": 37,
-      "calories_total": 669.0,
-      "steps": 400,
+      "calories_total": 2450.0,
+      "steps": 2493,
       "hrv_avg_ms": 86,
       "hrv_status": "BALANCED",
       "training_status": null,
@@ -76,34 +87,28 @@
       "training_status": null,
       "training_load_acute": null,
       "vo2max": null
-    },
-    {
-      "date": "2026-11-24",
-      "rhr_bpm": 38,
-      "calories_total": 3119.0,
-      "steps": 12527,
-      "hrv_avg_ms": 81,
-      "hrv_status": "BALANCED",
-      "training_status": null,
-      "training_load_acute": null,
-      "vo2max": 56.8
     }
   ],
   "activity_type_summary_30d": {
+    "cycling": {
+      "count": 2,
+      "total_duration_min": 42.9,
+      "total_distance_km": 12.61
+    },
+    "strength_training": {
+      "count": 7,
+      "total_duration_min": 209.8,
+      "total_distance_km": 0.0
+    },
     "running": {
-      "count": 12,
-      "total_duration_min": 491.7,
-      "total_distance_km": 100.2
+      "count": 11,
+      "total_duration_min": 442.2,
+      "total_distance_km": 89.36
     },
     "indoor_cycling": {
       "count": 4,
       "total_duration_min": 183.2,
       "total_distance_km": 89.73
-    },
-    "strength_training": {
-      "count": 6,
-      "total_duration_min": 181.2,
-      "total_distance_km": 0.0
     },
     "indoor_cardio": {
       "count": 1,
@@ -117,6 +122,42 @@
     }
   },
   "all_activities_30d": [
+    {
+      "activity_id": 25252903954,
+      "activity_type": "cycling",
+      "start_time": "2026-12-01 07:32:33",
+      "duration_min": 20.2,
+      "distance_km": 6.13,
+      "avg_hr_bpm": 98.0,
+      "max_hr_bpm": 122.0,
+      "calories": 186.0,
+      "training_effect_aerobic": 0.699999988079071,
+      "training_effect_anaerobic": 0.0
+    },
+    {
+      "activity_id": 25252423648,
+      "activity_type": "cycling",
+      "start_time": "2026-12-01 06:02:32",
+      "duration_min": 22.7,
+      "distance_km": 6.48,
+      "avg_hr_bpm": 99.0,
+      "max_hr_bpm": 131.0,
+      "calories": 219.0,
+      "training_effect_aerobic": 1.0,
+      "training_effect_anaerobic": 0.0
+    },
+    {
+      "activity_id": 25249632222,
+      "activity_type": "strength_training",
+      "start_time": "2026-11-30 21:15:16",
+      "duration_min": 28.6,
+      "distance_km": null,
+      "avg_hr_bpm": 86.0,
+      "max_hr_bpm": 127.0,
+      "calories": 199.0,
+      "training_effect_aerobic": 0.800000011920929,
+      "training_effect_anaerobic": 0.5
+    },
     {
       "activity_id": 25232008879,
       "activity_type": "running",
@@ -391,18 +432,6 @@
       "max_hr_bpm": 116.0,
       "calories": 249.0,
       "training_effect_aerobic": 0.4000000059604645,
-      "training_effect_anaerobic": 0.0
-    },
-    {
-      "activity_id": 24913135941,
-      "activity_type": "running",
-      "start_time": "2026-10-31 09:00:49",
-      "duration_min": 49.5,
-      "distance_km": 10.84,
-      "avg_hr_bpm": 134.0,
-      "max_hr_bpm": 148.0,
-      "calories": 865.0,
-      "training_effect_aerobic": 3.799999952316284,
       "training_effect_anaerobic": 0.0
     }
   ]
