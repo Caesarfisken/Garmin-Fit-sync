@@ -1,7 +1,7 @@
 {
   "meta": {
     "athlete_id": "Athlete_3B974C",
-    "generated_at": "2026-12-04T07:05:27.398759",
+    "generated_at": "2026-12-04T16:42:22.965758",
     "window_days": 30,
     "note": "This file covers ALL activity types for training load context. Detailed running lap dynamics remain in latest_run.json (running only). ATL/CTL not calculated here \u2014 Garmin's native training_status and training_load_acute fields are the closest available proxies. HRV and training status may be null on dates where Garmin has no data."
   },
@@ -14,8 +14,8 @@
     {
       "date": "2026-12-04",
       "rhr_bpm": 39,
-      "calories_total": 668.0,
-      "steps": 216,
+      "calories_total": 735.0,
+      "steps": 742,
       "hrv_avg_ms": 87,
       "hrv_status": "BALANCED",
       "training_status": null,
