@@ -1,7 +1,7 @@
 {
   "meta": {
     "athlete_id": "Athlete_3B974C",
-    "generated_at": "2026-12-18T18:41:37.364695",
+    "generated_at": "2026-12-18T23:24:43.369155",
     "window_days": 30,
     "note": "This file covers ALL activity types for training load context. Detailed running lap dynamics remain in latest_run.json (running only). ATL/CTL not calculated here \u2014 Garmin's native training_status and training_load_acute fields are the closest available proxies. HRV and training status may be null on dates where Garmin has no data."
   },
@@ -14,8 +14,8 @@
     {
       "date": "2026-12-18",
       "rhr_bpm": 37,
-      "calories_total": 648.0,
-      "steps": 86,
+      "calories_total": 2888.0,
+      "steps": 4908,
       "hrv_avg_ms": 77,
       "hrv_status": "BALANCED",
       "training_status": null,
@@ -90,6 +90,11 @@
     }
   ],
   "activity_type_summary_30d": {
+    "indoor_cycling": {
+      "count": 4,
+      "total_duration_min": 182.2,
+      "total_distance_km": 101.14
+    },
     "running": {
       "count": 12,
       "total_duration_min": 452.5,
@@ -105,11 +110,6 @@
       "total_duration_min": 22.1,
       "total_distance_km": 0.4
     },
-    "indoor_cycling": {
-      "count": 3,
-      "total_duration_min": 140.3,
-      "total_distance_km": 79.89
-    },
     "gravel_cycling": {
       "count": 1,
       "total_duration_min": 137.5,
@@ -122,6 +122,18 @@
     }
   },
   "all_activities_30d": [
+    {
+      "activity_id": 25437843513,
+      "activity_type": "indoor_cycling",
+      "start_time": "2026-12-18 22:08:14",
+      "duration_min": 41.9,
+      "distance_km": 21.25,
+      "avg_hr_bpm": 114.0,
+      "max_hr_bpm": 139.0,
+      "calories": 702.0,
+      "training_effect_aerobic": 3.0,
+      "training_effect_anaerobic": 3.0999999046325684
+    },
     {
       "activity_id": 25427923651,
       "activity_type": "running",
