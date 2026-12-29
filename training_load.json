@@ -1,7 +1,7 @@
 {
   "meta": {
     "athlete_id": "Athlete_3B974C",
-    "generated_at": "2026-12-29T14:40:20.671435",
+    "generated_at": "2026-12-29T22:02:38.338151",
     "window_days": 30,
     "note": "This file covers ALL activity types for training load context. Detailed running lap dynamics remain in latest_run.json (running only). ATL/CTL not calculated here \u2014 Garmin's native training_status and training_load_acute fields are the closest available proxies. HRV and training status may be null on dates where Garmin has no data."
   },
@@ -14,8 +14,8 @@
     {
       "date": "2026-12-29",
       "rhr_bpm": 37,
-      "calories_total": 1908.0,
-      "steps": 2450,
+      "calories_total": 2944.0,
+      "steps": 9693,
       "hrv_avg_ms": 92,
       "hrv_status": "BALANCED",
       "training_status": null,
@@ -90,6 +90,11 @@
     }
   ],
   "activity_type_summary_30d": {
+    "cross_country_skiing_ws": {
+      "count": 1,
+      "total_duration_min": 35.5,
+      "total_distance_km": 6.65
+    },
     "resort_skiing": {
       "count": 2,
       "total_duration_min": 534.1,
@@ -127,6 +132,18 @@
     }
   },
   "all_activities_30d": [
+    {
+      "activity_id": 25548237669,
+      "activity_type": "cross_country_skiing_ws",
+      "start_time": "2026-12-29 19:55:09",
+      "duration_min": 35.5,
+      "distance_km": 6.65,
+      "avg_hr_bpm": 114.0,
+      "max_hr_bpm": 145.0,
+      "calories": 433.0,
+      "training_effect_aerobic": 2.4000000953674316,
+      "training_effect_anaerobic": 0.800000011920929
+    },
     {
       "activity_id": 25543956654,
       "activity_type": "resort_skiing",
