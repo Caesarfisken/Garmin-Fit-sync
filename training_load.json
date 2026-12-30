@@ -1,7 +1,7 @@
 {
   "meta": {
     "athlete_id": "Athlete_3B974C",
-    "generated_at": "2026-12-29T22:02:38.338151",
+    "generated_at": "2026-12-30T13:47:29.121079",
     "window_days": 30,
     "note": "This file covers ALL activity types for training load context. Detailed running lap dynamics remain in latest_run.json (running only). ATL/CTL not calculated here \u2014 Garmin's native training_status and training_load_acute fields are the closest available proxies. HRV and training status may be null on dates where Garmin has no data."
   },
@@ -12,10 +12,21 @@
   },
   "daily_health_metrics_7d": [
     {
+      "date": "2026-12-30",
+      "rhr_bpm": 38,
+      "calories_total": 682.0,
+      "steps": 153,
+      "hrv_avg_ms": 82,
+      "hrv_status": "BALANCED",
+      "training_status": null,
+      "training_load_acute": null,
+      "vo2max": null
+    },
+    {
       "date": "2026-12-29",
       "rhr_bpm": 37,
-      "calories_total": 2944.0,
-      "steps": 9693,
+      "calories_total": 3255.0,
+      "steps": 9902,
       "hrv_avg_ms": 92,
       "hrv_status": "BALANCED",
       "training_status": null,
@@ -76,17 +87,6 @@
       "training_status": null,
       "training_load_acute": null,
       "vo2max": 57.3
-    },
-    {
-      "date": "2026-12-23",
-      "rhr_bpm": 37,
-      "calories_total": 2519.0,
-      "steps": 4814,
-      "hrv_avg_ms": 98,
-      "hrv_status": "BALANCED",
-      "training_status": null,
-      "training_load_acute": null,
-      "vo2max": null
     }
   ],
   "activity_type_summary_30d": {
@@ -101,9 +101,9 @@
       "total_distance_km": 105.42
     },
     "running": {
-      "count": 11,
-      "total_duration_min": 442.8,
-      "total_distance_km": 90.73
+      "count": 10,
+      "total_duration_min": 396.9,
+      "total_distance_km": 81.65
     },
     "strength_training": {
       "count": 8,
@@ -491,18 +491,6 @@
       "calories": 199.0,
       "training_effect_aerobic": 0.800000011920929,
       "training_effect_anaerobic": 0.5
-    },
-    {
-      "activity_id": 25232008879,
-      "activity_type": "running",
-      "start_time": "2026-11-29 08:06:10",
-      "duration_min": 45.9,
-      "distance_km": 9.08,
-      "avg_hr_bpm": 126.0,
-      "max_hr_bpm": 158.0,
-      "calories": 732.0,
-      "training_effect_aerobic": 3.200000047683716,
-      "training_effect_anaerobic": 2.0999999046325684
     }
   ]
 }
